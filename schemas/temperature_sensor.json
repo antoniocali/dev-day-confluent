@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "temperature_sensor",
+  "title": "TemperatureSensor",
+  "description": "A temperature sensor reading produced to the temperature_sensors Kafka topic",
+  "type": "object",
+  "properties": {
+    "sensor_id": {
+      "type": "string",
+      "description": "Unique sensor identifier (e.g. sensor-1)"
+    },
+    "temperature": {
+      "type": "number",
+      "description": "Temperature reading in degrees Celsius, 4 decimal places"
+    },
+    "healthy": {
+      "type": "boolean",
+      "description": "False ~1% of the time to simulate a faulty sensor state"
+    },
+    "timestamp": {
+      "type": "integer",
+      "description": "Event time as Unix epoch milliseconds"
+    }
+  },
+  "required": ["sensor_id", "temperature", "healthy", "timestamp"],
+  "additionalProperties": false
+}

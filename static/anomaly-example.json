@@ -1,0 +1,30 @@
+{
+  "sensor_id": "sensor-1",
+  "window_start": 1773735296000000,
+  "window_end": 1773735297000000,
+  "avg_temperature": 24.815150000000003,
+  "anomaly": {
+    "org.apache.flink.avro.generated.record.temperature_anomalies_value_anomaly": {
+      "timestamp": {
+        "long": 1773735296999000
+      },
+      "actual_value": {
+        "double": 24.815150000000003
+      },
+      "forecast_value": {
+        "double": 24.275555008008965
+      },
+      "lower_bound": {
+        "double": 22.426888390849154
+      },
+      "upper_bound": {
+        "double": 26.124221625168776
+      },
+      "is_anomaly": {
+        "boolean": false
+      },
+      "rmse": null,
+      "aic": null
+    }
+  }
+}

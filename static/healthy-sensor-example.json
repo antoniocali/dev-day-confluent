@@ -1,0 +1,9 @@
+[
+  {
+    "sensor_id": "sensor-2",
+    "temperature": 24.7308,
+    "event_time": {
+      "long": 1773735295031
+    }
+  }
+]

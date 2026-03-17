@@ -1,0 +1,14 @@
+[
+  {
+    "sensor_id": "sensor-1",
+    "temperature": 25.5362,
+    "healthy": false,
+    "timestamp": 1773735297277
+  },
+  {
+    "sensor_id": "sensor-3",
+    "temperature": 24.9421,
+    "healthy": true,
+    "timestamp": 1773735297075
+  }
+]
